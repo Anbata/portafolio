@@ -1,0 +1,14 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.code-workspace
+
+# Dependencias (cuando uses npm en el futuro)
+node_modules/
+
+# Variables de entorno (contraseñas, API keys — NUNCA subir esto)
+.env
+.env.local

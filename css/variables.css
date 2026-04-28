@@ -1,0 +1,70 @@
+:root {
+    /* Fondos — de más oscuro a más claro */
+
+    --color-fondo: #0a0a0f; /* fondo principal de la página */
+    --color-fondo-segundario: #12121a;  /* fondo de cards y secciones */
+    --color-fondo-terciario: #1a1a2e;   /* fondo de elementos hover */
+
+    /* Textos */
+    --color-texto-primario: #e8e8f0;
+    --color-texto-segundario: #a0a0b8;
+    --color-texto-muted: #606078;
+
+    /* Acento — el color que define la identidad visual */
+    --color-acento: #64ffda; /* verde-aqua, color principal */
+    --color-acento-hover: #4cd8b8; /* versión más oscura para hover */
+    --color-acento-opaco: #64ffda1a; /* acento con transparencia (1a = 10% opacidad) */
+
+    /*Bordes*/
+    --color-borde: #2a2a3e; /* bordes de cards y separadores */
+    --color-borde-hover: #64ffda40; /* borde iluminado en hover (40 = 25% opacidad) */
+
+    /*--------Tipografia-----------*/
+    --fuente-titulo: 'Space Grotesk', sans-serif;
+    --fuente-cuerpo: 'Inter', sans-serif;
+
+    /*Tamaño de fuente - escala tipografica*/
+
+    --texto-xs: 0.75rem;
+    --texto-sm: 0.875rem;
+    --texto-base: 1rem;
+    --texto-lg: 1.125rem;
+    --texto-x1: 1.5rem;
+    --texto-2x1: 2rem;
+    --texto-3x1: 3rem;
+    --texto-4x1: 4rem;
+
+    /*Espaciado*/
+
+    --espacio-xs: o.5rem;
+    --espaciado-sm: 1rem;
+    --espaciado-md: 1.5rem;
+    --epaciado-lg: 2rem;
+    --espaciado-xl: 3rem;
+    --espaciado-2x1: 5rem;
+
+    /*Bordes y redondeo*/
+
+    --radio-sm: 4px;
+    --radio-md: 8px;
+    --radio-lg: 16px;
+    --radio-full: 9999px;
+
+    /*Transiciones*/
+
+    --transicion-rapida: 150ms ease;
+    --transicion-normal: 300ms ease;
+    --transicion-lenta: 500ms ease;
+
+    /*Sombras*/
+
+    --sombra-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+    --sombra-md: 0 4px 20px rgba(0, 0, 0, 0.4);
+    --sombra-acento: 0 0 20px rgba(100, 255, 218, 0.15);
+
+    /*Layout*/
+
+    --ancho-maximo: 1100pc;
+    --ancho-nav: 250px;
+
+}
